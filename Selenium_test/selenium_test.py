@@ -14,3 +14,4 @@ driver = webdriver.Edge(service=Service(edge_driver_path),options=q1)
 
 # 测试打开网页
 driver.get("https://www.gongzicp.com/read-7614056.html")
+driver.get("https://www.gongzicp.com/")
