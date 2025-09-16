@@ -4,7 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="7b9b904f-847b-495f-a89d-f4be6b1efcb8" name="Changes" comment="" />
+    <list default="true" id="7b9b904f-847b-495f-a89d-f4be6b1efcb8" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/Selenium_test/selenium_test.py" beforeDir="false" afterPath="$PROJECT_DIR$/Selenium_test/selenium_test.py" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -12,7 +14,20 @@
   </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+    <option name="ROOT_SYNC" value="DONT_SYNC" />
   </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "LHW-060805"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/LHW-060805/python_study1.git",
+    "accountId": "bd3fdb52-9432-4dd1-8756-58653870ba60"
+  }
+}]]></component>
   <component name="HighlightingSettingsPerFile">
     <setting file="file://$PROJECT_DIR$/自学python1.py" root0="FORCE_HIGHLIGHTING" />
   </component>
@@ -40,7 +55,7 @@
     "Python.自学python4（datetime）.executor": "Run",
     "Python.自学python5.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
-    "git-widget-placeholder": "main",
+    "git-widget-placeholder": "master",
     "ignore.virus.scanning.warn.message": "true",
     "last_opened_file_path": "D:/python_study1",
     "node.js.detected.package.eslint": "true",
