@@ -4,7 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="7b9b904f-847b-495f-a89d-f4be6b1efcb8" name="Changes" comment="">
+    <list default="true" id="7b9b904f-847b-495f-a89d-f4be6b1efcb8" name="Changes" comment="测试窗口test1">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Selenium_test/selenium_test.py" beforeDir="false" afterPath="$PROJECT_DIR$/Selenium_test/selenium_test.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -42,31 +43,33 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;Python.main.executor&quot;: &quot;Run&quot;,
-    &quot;Python.selenium_test.executor&quot;: &quot;Run&quot;,
-    &quot;Python.自学python0.executor&quot;: &quot;Run&quot;,
-    &quot;Python.自学python0（练习部分） (1).executor&quot;: &quot;Run&quot;,
-    &quot;Python.自学python1 (1).executor&quot;: &quot;Run&quot;,
-    &quot;Python.自学python2.executor&quot;: &quot;Run&quot;,
-    &quot;Python.自学python3（代码练习）.executor&quot;: &quot;Run&quot;,
-    &quot;Python.自学python4（datetime）.executor&quot;: &quot;Run&quot;,
-    &quot;Python.自学python5.executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
-    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;D:/python_study1&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;project.propVCSSupport.DirectoryMappings&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.main.executor": "Run",
+    "Python.selenium_test.executor": "Run",
+    "Python.自学python0.executor": "Run",
+    "Python.自学python0（练习部分） (1).executor": "Run",
+    "Python.自学python1 (1).executor": "Run",
+    "Python.自学python1.executor": "Run",
+    "Python.自学python2.executor": "Run",
+    "Python.自学python3（代码练习）.executor": "Run",
+    "Python.自学python4（datetime）.executor": "Run",
+    "Python.自学python5.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "git-widget-placeholder": "master",
+    "ignore.virus.scanning.warn.message": "true",
+    "last_opened_file_path": "D:/python_study1",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "project.propVCSSupport.DirectoryMappings",
+    "vue.rearranger.settings.migration": "true"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="D:\python_study" />
@@ -256,10 +259,23 @@
       <workItem from="1737344135870" duration="6443000" />
       <workItem from="1737351192008" duration="107000" />
     </task>
+    <task id="LOCAL-00001" summary="测试窗口test1">
+      <option name="closed" value="true" />
+      <created>1758201399297</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1758201399297</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="测试窗口test1" />
+    <option name="LAST_COMMIT_MESSAGE" value="测试窗口test1" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/python_study$python0__1_.coverage" NAME="自学python0（练习部分） (1) 覆盖结果" MODIFIED="1737278404090" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
